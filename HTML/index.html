@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StreamVerse Portal</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', Arial, sans-serif;
+        }
+
+        body {
+            background-color: #0f172a;
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        /* Center Content Container */
+        .portal-container {
+            max-width: 800px;
+            margin: auto;
+            padding: 3rem 1.5rem;
+            text-align: center;
+        }
+
+        .portal-logo {
+            font-size: 3.5rem;
+            font-weight: 900;
+            color: #e50914;
+            letter-spacing: 3px;
+            margin-bottom: 0.5rem;
+            text-transform: uppercase;
+        }
+
+        .portal-subtitle {
+            color: #94a3b8;
+            font-size: 1.2rem;
+            margin-bottom: 3rem;
+        }
+
+        /* Navigation List Grid */
+        .links-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.25rem;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        @media (min-width: 600px) {
+            .links-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .portal-btn {
+            background-color: #111827;
+            border: 1px solid #1f2937;
+            color: #ffffff;
+            padding: 1.25rem;
+            font-size: 1.1rem;
+            font-weight: 700;
+            text-decoration: none;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.75rem;
+            transition: all 0.2s ease-in-out;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        .portal-btn:hover {
+            border-color: #e50914;
+            background-color: #1f2937;
+            transform: translateY(-3px);
+        }
+
+        .portal-btn i {
+            font-size: 1.25rem;
+        }
+
+        /* Icon Colors */
+        .fa-play { color: #e50914; }
+        .fa-face-smile { color: #eab308; }
+        .fa-magnifying-glass { color: #38bdf8; }
+        .fa-clapperboard { color: #c084fc; }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 1.5rem;
+            color: #64748b;
+            font-size: 0.9rem;
+            border-top: 1px solid #111827;
+            background-color: #030712;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="portal-container">
+        <h1 class="portal-logo">StreamVerse</h1>
+        <p class="portal-subtitle">Welcome to your movie discovery portal. Click a section below to explore:</p>
+
+        <div class="links-grid">
+            
+            <a href="movie.html" class="portal-btn">
+                <i class="fa-solid fa-play"></i> Movie Page
+            </a>
+
+            <a href="mood.html" class="portal-btn">
+                <i class="fa-regular fa-face-smile"></i> Mood Page
+            </a>
+
+            <a href="search.html" class="portal-btn">
+                <i class="fa-solid fa-magnifying-glass"></i> Search Page
+            </a>
+
+            <a href="watchlist.html" class="portal-btn">
+                <i class="fa-solid fa-clapperboard"></i> Watchlist Page
+            </a>
+
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 StreamVerse Platform. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
